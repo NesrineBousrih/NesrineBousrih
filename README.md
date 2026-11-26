@@ -5,8 +5,6 @@
 ### 🚀 DevOps | SRE | Cloud Enthusiast 🚀
 
 ![Profile Views](https://komarev.com/ghpvc/?username=NesrineBousrih&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/NesrineBousrih?label=FOLLOWERS&style=for-the-badge&color=0e75b6)
-![Stars](https://img.shields.io/github/stars/NesrineBousrih?label=STARS&style=for-the-badge&color=dfb317)
 
 ### 🌐 [Visit my portfolio → nesrinebousrih.github.io](https://nesrinebousrih.github.io/)
 
